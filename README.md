@@ -1,5 +1,5 @@
 ## Hi there 👋
-My name is Alejandro, an informatics student whose path has crossed with yours — or at least that’s what I think. Since you are still reading these lines, I’ll get to the point.
+My name is Alejandro, a tech student whose path has crossed with yours — or at least that’s what I think. Since you are still reading these lines, I’ll get to the point.
 
 I like to write poems and read new stories. I enjoy chatting with almost anyone, but I’m also a little introverted (it makes no sense, right?). Recently, I’ve found decentralized applications quite interesting, but right now my goal is to spend the next two years preparing to start studying a Mathematics degree, since I find it more useful than getting a technology degree nowadays.
 
